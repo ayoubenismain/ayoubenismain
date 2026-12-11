@@ -96,7 +96,7 @@ My interests extend beyond web development into **AI engineering, intelligent sy
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Projects
 
 ### 📚 IssatsoDocs — Academic Resource Platform
 
